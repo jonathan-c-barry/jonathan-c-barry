@@ -11,9 +11,57 @@
 <p align="left">
 </p>
 
-<h3 align="left">Past Research:</h3>
+Programming Languages: Python, R, SQL
+
+Python Libraries: Pandas, Matplotlib, Seaborn, GeoPandas
+
+Statistical Analysis & Machine Learning: Linear Regression, Logistic Regression, ANOVA, Model Diagnostics, Best Subset Selection, Naive Bayes, Support Vector Machines, K-Means Clustering
+
+Database Management: MySQL, SQL, Amazon AWS
+
+Software: RStudio, Microsoft Excel, PowerPoint
+
+<h3 align="left">Research Projects:</h3>
 <p align="left">
 </p>
+
+
+
+Projects & Research
+
+Natural Language Processing – Magic: The Gathering Card Text
+
+* Exploring NLP techniques and machine learning approaches for text-based data analysis.
+
+Predicting Click-Rate Through Website Design | R
+
+* Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
+
+* Evaluated predictive performance using sensitivity and specificity.
+
+Prediction and Analysis of Home Sale Prices | R
+
+* Developed a multiple linear regression model using AIC-based stepwise selection and ANOVA testing.
+
+* Evaluated model assumptions through residual analysis, serial correlation testing, and influential observation diagnostics.
+
+Sustaining Sprint Velocity In-Season Using Logistic Regression | Python, R
+
+* Constructed a logistic regression model to analyze University of Arizona football performance data.
+
+* Conducted exploratory data analysis and diagnostic testing to evaluate model fit.
+
+The Big House vs. The Big Mac | Python, SQL
+
+* Developed a SQL database integrating business data retrieved through the Yelp API.
+
+* Used GeoPandas to visualize crime distributions and examine spatial relationships between restaurant locations and crime statistics.
+
+ASA DataFest 2025 & 2026
+
+* Collaborated with teammates to clean, process, and statistically analyze datasets.
+
+* Awarded Best Insight in the 2025 competition as a member of Team X-Bar Craft.
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
