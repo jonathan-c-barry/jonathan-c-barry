@@ -26,13 +26,6 @@ Software: RStudio, Microsoft Excel, PowerPoint
 </p>
 
 
-
-Projects & Research
-
-Natural Language Processing – Magic: The Gathering Card Text
-
-* Exploring NLP techniques and machine learning approaches for text-based data analysis.
-
 Predicting Click-Rate Through Website Design | R
 
 * Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
