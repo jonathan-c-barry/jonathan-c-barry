@@ -26,25 +26,25 @@ Software: RStudio, Microsoft Excel, PowerPoint
 </p>
 
 
-Predicting Click-Rate Through Website Design | R
+Predicting Click-Rate Through Website Design
 
 * Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
 
 * Evaluated predictive performance using sensitivity and specificity.
 
-Prediction and Analysis of Home Sale Prices | R
+Prediction and Analysis of Home Sale Prices
 
 * Developed a multiple linear regression model using AIC-based stepwise selection and ANOVA testing.
 
 * Evaluated model assumptions through residual analysis, serial correlation testing, and influential observation diagnostics.
 
-Sustaining Sprint Velocity In-Season Using Logistic Regression | Python, R
+Sustaining Sprint Velocity In-Season Using Logistic Regression
 
 * Constructed a logistic regression model to analyze University of Arizona football performance data.
 
 * Conducted exploratory data analysis and diagnostic testing to evaluate model fit.
 
-The Big House vs. The Big Mac | Python, SQL
+The Big House vs. The Big Mac
 
 * Developed a SQL database integrating business data retrieved through the Yelp API.
 
