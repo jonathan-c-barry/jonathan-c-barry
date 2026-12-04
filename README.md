@@ -7,7 +7,11 @@
 
 - 📫 How to reach me **jonathanbarry@arizona.edu**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Technical Skills:</h3>
+<p align="left">
+</p>
+
+<h3 align="left">Past Research:</h3>
 <p align="left">
 </p>
 
