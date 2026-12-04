@@ -28,30 +28,28 @@ Software: RStudio, Microsoft Excel, PowerPoint
 
 Predicting Click-Rate Through Website Design
 
+* Analyzed customer click rate to predict purchasing using various algorithms to compare quality of engagement
 * Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
 
 Prediction and Analysis of Home Sale Prices
 
+* Analyzed customer click rate to predict purchasing using various algorithms to compare quality of engagement
 * Developed a multiple linear regression model using AIC-based stepwise selection and ANOVA testing.
-
 * Evaluated model assumptions through residual analysis, serial correlation testing, and influential observation diagnostics.
 
 Sustaining Sprint Velocity In-Season Using Logistic Regression
 
-* Constructed a logistic regression model to analyze University of Arizona football performance data.
-
-* Conducted exploratory data analysis and diagnostic testing to evaluate model fit.
+* Analyzed UofA football performance data to suggest training improvements to increase total exertion in play
+* conducted exploratory data analysis, constructed a logistic regression model, and performed diagnostic testing to evaluate model fit.
 
 The Big House vs. The Big Mac
 
 * Developed a SQL database integrating business data retrieved through the Yelp API.
-
-* Used GeoPandas to visualize crime distributions and examine spatial relationships between restaurant locations and crime statistics.
+* Used GeoPandas to visualize crime distributions and examine spatial relationships between restaurant locations and crime statistics via heat-mapping.
 
 ASA DataFest 2025 & 2026
 
 * Collaborated with teammates to clean, process, and statistically analyze datasets.
-
 * Awarded Best Insight in the 2025 competition as a member of Team X-Bar Craft.
 
 <h3 align="left">Languages and Tools:</h3>
