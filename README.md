@@ -26,8 +26,9 @@ Software: RStudio, Microsoft Excel, PowerPoint
 </p>
 
 
-Predicting Click-Rate Through Website Design
----------------------------------------------
+
+<h4 align="left">Predicting Click-Rate Through Website Design:</h3>
+
 * Analyzed customer click rate to predict purchasing using various algorithms to compare quality of engagement
 * Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
 
