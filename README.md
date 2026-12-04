@@ -30,8 +30,6 @@ Predicting Click-Rate Through Website Design
 
 * Implemented and compared machine learning models, including Naive Bayes, Logistic Regression, Support Vector Machines, and K-Means Clustering.
 
-* Evaluated predictive performance using sensitivity and specificity.
-
 Prediction and Analysis of Home Sale Prices
 
 * Developed a multiple linear regression model using AIC-based stepwise selection and ANOVA testing.
