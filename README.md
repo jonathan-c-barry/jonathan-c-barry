@@ -41,7 +41,7 @@ Software: RStudio, Microsoft Excel, PowerPoint
 <h4 align="left">Sustaining Sprint Velocity In-Season Using Logistic Regression:</h3>
 
 * Analyzed UofA football performance data to suggest training improvements to increase total exertion in play
-* conducted exploratory data analysis, constructed a logistic regression model, and performed diagnostic testing to evaluate model fit.
+* Conducted exploratory data analysis, constructed a logistic regression model, and performed diagnostic testing to evaluate model fit.
 
 <h4 align="left">The Big House vs. The Big Mac:</h3>
 
